@@ -10,7 +10,7 @@ import autoprefixer from 'autoprefixer' // This plugin helps to add vendor prefi
 import postcss from 'rollup-plugin-postcss-modules' // This plugin helps to process CSS files
 import peerDepsExternal from 'rollup-plugin-peer-deps-external' // This plugin helps to exclude peer dependencies from the bundle
 
-import pkg from './package.json' assert { type: 'json' }
+import pkg from './package.json' with { type: 'json' }
 
 export default [
   {
