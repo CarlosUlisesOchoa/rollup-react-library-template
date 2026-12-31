@@ -19,7 +19,7 @@ This boilerplate leverages [Rollup](https://rollupjs.org/) for bundling, providi
 
 ## Requirements
 
-- Node.js 20.19 or newer. Node 18 is no longer supported.
+- Node.js 20.19+ (20.x), 22.13+ (22.x), or 24 and newer. Node 18, 21 and 23 are not supported.
 
 ## Getting Started
 
