@@ -17,6 +17,10 @@ This boilerplate leverages [Rollup](https://rollupjs.org/) for bundling, providi
 - Automatic externalization of peerDependencies in the Rollup bundle using [rollup-plugin-peer-deps-external](https://www.npmjs.com/package/rollup-plugin-peer-deps-external).
 - Code formatting and linting with ESLint & Prettier.
 
+## Requirements
+
+- Node.js 20.19 or newer. Node 18 is no longer supported.
+
 ## Getting Started
 
 1. Create a new repository using this template.
